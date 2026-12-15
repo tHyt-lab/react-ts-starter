@@ -6,7 +6,7 @@
 
 version: 2
 updates:
-  - package-ecosystem: "npm" # See documentation for possible values
+  - package-ecosystem: "bun" # Bun (bun.lock). The legacy binary bun.lockb is not supported by Dependabot
     directory: "/" # Location of package manifests
     schedule:
       interval: "weekly"
